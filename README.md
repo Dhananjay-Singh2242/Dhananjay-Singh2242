@@ -50,5 +50,4 @@ loop: [build, break, debug, repeat]
  
 </div>
 -->
- 
 <img width="100%" alt="" [src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,50:2c5364,100:0f2027&height=110&section=footer](src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,50:2c5364,100:0f2027&height=110&section=footer)" />
