@@ -1,6 +1,6 @@
 <div align="center">
  
-<img width="100%" alt="Dhananjay Singh" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:7f5af0&height=210&section=header&text=Sudhanshu%20Kumar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
+<img width="100%" alt="Dhananjay Singh" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:7f5af0&height=210&section=header&text=Dhananjay%20Singh&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
  
 <a href="https://github.com/Dhananjay-Singh2242">
   <img alt="Build. Break. Debug. Repeat." src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=7F5AF0&center=true&vCenter=true&width=600&lines=Hi+there%2C+welcome+to+my+GitHub!;Build.+Break.+Debug.+Repeat.;Always+learning+something+new" />
