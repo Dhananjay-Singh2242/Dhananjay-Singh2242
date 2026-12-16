@@ -1,53 +1,59 @@
 <div align="center">
- 
-<img width="100%" alt="Dhananjay Singh" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:7f5af0&height=210&section=header&text=Dhananjay%20Singh&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
- 
-<a href="https://github.com/Dhananjay-Singh2242">
-  <img alt="Build. Break. Debug. Repeat." src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=7F5AF0&center=true&vCenter=true&width=600&lines=Hi+there%2C+welcome+to+my+GitHub!;Build.+Break.+Debug.+Repeat.;Always+learning+something+new" />
-</a>
- 
+
+<img width="100%" alt="Dhananjay Singh, Java Backend Developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:7f5af0&height=210&section=header&text=Dhananjay%20Singh&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Java%20Backend%20Developer&descSize=20&descAlignY=56" />
+
+<img alt="Java, Spring Boot, microservices" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7F5AF0&center=true&vCenter=true&width=650&lines=Java+21+%7C+Spring+Boot+3+%7C+Microservices;REST+APIs+and+event-driven+systems;Build.+Break.+Debug.+Repeat." />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/dhananjaysingh2004/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge)](https://my-portfolio-eta-cyan-50.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-2C5364?style=for-the-badge)](mailto:dhananjay.ansh2242@gmail.com)
+
 </div>
- 
+
 ## 👋 About me
- 
-```yaml
-name: Dhananjay Singh
-github: Dhananjay-Singh2242
-loop: [build, break, debug, repeat]
-```
- 
-<!-- Fill these in, then move them out of this comment so they show up:
-- 🔭 I'm currently working on **PROJECT**
-- 🌱 I'm currently learning **TOPIC**
-- 💬 Ask me about **TOPIC**
-- ⚡ Fun fact: **FACT**
--->
- 
-## 🛠️ Tools I use
- 
+
+I'm a Java backend developer with 1+ year of experience building Spring Boot microservices for a live consultation app with 10K+ users.
+
+- 🔭 Working at **Amplied Technologies** on a platform of 25 microservices
+- 🧩 I build REST APIs, RabbitMQ event flows, and payment and subscription features
+- 📱 I care about changing APIs without breaking mobile apps already in users' hands
+- 🧪 I've written 580+ JUnit and Mockito tests
+- 💬 Ask me about Spring Boot, Redis caching, RabbitMQ or Keycloak
+
+## 🛠️ Tech stack
+
+| Area | Technologies |
+|---|---|
+| **Backend** | Java 21, Spring Boot 3, Spring Security, Spring Data JPA, Hibernate |
+| **Data** | PostgreSQL, MongoDB, Redis, Flyway |
+| **Messaging & security** | RabbitMQ, Resilience4j, Keycloak, JWT |
+| **Cloud & DevOps** | AWS, Docker, Kubernetes, Helm, GitHub Actions, ArgoCD |
+| **Testing & tools** | JUnit 5, Mockito, Postman, Git, IntelliJ IDEA |
+
 <div align="center">
- 
-<!-- Add languages and frameworks to the list after "i=", e.g. java,spring,react,python,mysql
-     All icon names: https://skillicons.dev -->
-<img alt="VS Code, IntelliJ IDEA, Docker, Postman, Git, GitHub" src="https://skillicons.dev/icons?i=vscode,idea,docker,postman,git,github&theme=dark" />
- 
+
+<img alt="Main tools" src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mongodb,redis,rabbitmq,aws,docker,kubernetes,githubactions,idea&theme=dark&perline=12" />
+
 </div>
- 
+
+## 🚀 Project
+
+**Attendance Management System**: a role-based attendance system with REST APIs.
+
+- Keycloak access control for Admin and User roles
+- MySQL for attendance data, MongoDB for audit logs
+- Redis for frequently read data, RabbitMQ for async work
+
 ## 📈 GitHub streak
- 
+
 <div align="center">
- 
+
 <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=Dhananjay-Singh2242&theme=tokyonight&hide_border=true" />
- 
+
 </div>
- 
-<!-- Replace YOUR-LINKEDIN, then move this section out of the comment:
-## 🤝 Let's connect
- 
+
 <div align="center">
- 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN)
- 
-</div>
--->
+
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,50:2c5364,100:0f2027&height=110&section=footer" />
+
+</div>
